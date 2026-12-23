@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dentelia-primary: #173B56;
+  --color-dentelia-deep: #0F293D;
+  --color-dentelia-soft: #214E70;
+  --color-dentelia-accent: #28A9A1;
+  --color-dentelia-accent-hover: #218F88;
+  --color-dentelia-tint: #E9F6F5;
+  --color-dentelia-bg: #F7FAFC;
+  --color-dentelia-text: #263746;
+  --color-dentelia-muted: #64748B;
+
+  --font-heading: "Manrope", "IBM Plex Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", "IBM Plex Sans Arabic", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-arabic: "IBM Plex Sans Arabic", "Manrope", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-card: 0 2px 12px -4px rgba(23, 59, 86, 0.08), 0 1px 3px rgba(23, 59, 86, 0.05);
+  --shadow-elevated: 0 20px 50px -18px rgba(23, 59, 86, 0.22), 0 4px 12px rgba(23, 59, 86, 0.06);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F7FAFC;
+    color: #263746;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+  }
+
+  html[lang="ar"],
+  html[lang="ar"] h1,
+  html[lang="ar"] h2,
+  html[lang="ar"] h3,
+  html[lang="ar"] h4 {
+    font-family: var(--font-arabic);
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  :focus-visible {
+    outline: 2px solid #28A9A1;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+

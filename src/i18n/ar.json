@@ -1,0 +1,388 @@
+{
+  "meta": {
+    "home": {
+      "title": "Dentelia Dental Center – رعاية أسنان متميزة وحجز مواعيد عبر الإنترنت",
+      "description": "مركز Dentelia Dental Center يقدم رعاية أسنان مخصصة تجمع بين التقنية الحديثة والخبرة الطبية وحجز المواعيد بسهولة."
+    },
+    "about": {
+      "title": "عن العيادة – Dentelia Dental Center",
+      "description": "تعرف على رسالة Dentelia Dental Center وقيمه ومنهجيته الطبية ومرافقه الحديثة."
+    },
+    "treatments": {
+      "title": "العلاجات والتخصصات – Dentelia Dental Center",
+      "description": "استعرض دليل علاجات الأسنان في Dentelia Dental Center واحجز موعدك عبر الإنترنت."
+    },
+    "doctors": {
+      "title": "أطباؤنا – Dentelia Dental Center",
+      "description": "تعرف على الفريق الطبي في Dentelia Dental Center واختر طبيبك عند حجز الموعد."
+    },
+    "gallery": {
+      "title": "معرض الصور – Dentelia Dental Center",
+      "description": "استكشف الاستقبال وغرف الفحص والبيئة الهادئة في Dentelia Dental Center."
+    },
+    "contact": {
+      "title": "تواصل معنا – Dentelia Dental Center",
+      "description": "بيانات التواصل وأوقات العمل والموقع ونموذج المراسلة لمركز Dentelia Dental Center."
+    },
+    "booking": {
+      "title": "احجز موعداً – Dentelia Dental Center",
+      "description": "احجز استشارتك عبر الإنترنت باختيار العلاج والطبيب والتاريخ والوقت المتاح."
+    },
+    "admin": {
+      "title": "لوحة الإدارة – Dentelia Dental Center",
+      "description": "لوحة تحكم آمنة مخصصة لفريق العمل المصرح له في Dentelia Dental Center."
+    }
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "about": "عن العيادة",
+    "treatments": "العلاجات",
+    "doctors": "أطباؤنا",
+    "gallery": "المعرض",
+    "contact": "تواصل معنا",
+    "book": "احجز موعداً",
+    "admin": "بوابة الفريق",
+    "selectLanguage": "اختر اللغة",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "skipToContent": "الانتقال إلى المحتوى الرئيسي"
+  },
+  "common": {
+    "bookAppointment": "احجز موعداً",
+    "discoverClinic": "اكتشف عيادتنا",
+    "viewAllTreatments": "عرض جميع العلاجات",
+    "viewTeam": "تعرّف على الفريق",
+    "learnMore": "اعرف المزيد",
+    "back": "رجوع",
+    "next": "متابعة",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "close": "إغلاق",
+    "minutes": "دقيقة",
+    "toConfirm": "قيد التأكيد من العيادة",
+    "illustrativeImageNote": "صورة معمارية توضيحية — يمكن استبدالها بالصور الرسمية للعيادة.",
+    "previewBanner": "وضع المعاينة المحلية: لم يتم ربط Supabase بعد. يتم حفظ الحجوزات وتعديلات الإدارة محلياً داخل المتصفح.",
+    "loading": "جارٍ التحميل...",
+    "all": "الكل",
+    "search": "بحث..."
+  },
+  "home": {
+    "heroEyebrow": "Dentelia Dental Center · رعاية مخصصة",
+    "heroTitle": "ابتسامتك تستحق عناية استثنائية.",
+    "heroSubtitle": "اكتشف رعاية أسنان مخصصة تجمع بين التقنية الحديثة والخبرة المهنية وتجربة علاجية مريحة ومطمئنة.",
+    "primaryCta": "احجز موعداً",
+    "secondaryCta": "اكتشف عيادتنا",
+    "trustEyebrow": "ركائز موثقة",
+    "trustItems": [
+      {
+        "title": "تخصصات منظمة",
+        "description": "دليل واضح يشمل الوقاية والعلاجات العامة والمتخصصة."
+      },
+      {
+        "title": "فريق طبي متفرغ",
+        "description": "ملفات أطباء مرتبطة بجداول عمل ومواعيد فعلية."
+      },
+      {
+        "title": "تجهيزات حديثة",
+        "description": "غرف استشارة مصممة للراحة والتعقيم والوضوح الطبي."
+      },
+      {
+        "title": "رعاية محورها المريض",
+        "description": "استماع جيد وشرح شفاف وتجربة حجز سهلة عبر الإنترنت."
+      }
+    ],
+    "servicesEyebrow": "علاجاتنا",
+    "servicesTitle": "رعاية مدروسة لكل مراحل صحة ابتسامتك",
+    "servicesSubtitle": "دليل قابل للتفعيل والإخفاء من لوحة الإدارة ليعكس فقط التخصصات المعتمدة لدى العيادة.",
+    "aboutEyebrow": "عن العيادة",
+    "aboutTitle": "بيئة علاجية هادئة مصممة لراحتك",
+    "aboutDesc": "يجمع مركز Dentelia Dental Center بين التصميم المريح والاستقبال المهني ونظام حجز إلكتروني منظم لتبسيط زيارتك.",
+    "aboutBullets": [
+      "حجز مواعيد عبر الإنترنت حسب التوافر الفعلي",
+      "معايير تعقيم ثابتة وغرف استشارة هادئة",
+      "تقليل البيانات المطلوبة وحماية خصوصية المريض"
+    ],
+    "teamEyebrow": "الفريق الطبي",
+    "teamTitle": "أطباء يستمعون إليك باهتمام",
+    "teamSubtitle": "تُدار الأسماء والمؤهلات والصور الرسمية مباشرة من لوحة الإدارة.",
+    "testimonialsTitle": "آراء المرضى",
+    "testimonialsPending": "لن تُنشر أي شهادات أو تقييمات مرضى إلا بعد الحصول على موافقة كتابية مسبقة.",
+    "ctaTitle": "هل أنت مستعد للاعتناء بابتسامتك؟",
+    "ctaSubtitle": "اختر العلاج والطبيب والوقت المناسب لك خلال لحظات.",
+    "ctaButton": "احجز موعدك الآن"
+  },
+  "about": {
+    "eyebrow": "عن العيادة",
+    "title": "Dentelia Dental Center: دقة طبية وطمأنينة",
+    "subtitle": "بيئة عصرية صُممت لتوفير رعاية واضحة ومريحة تحترم كل مريض.",
+    "historyTitle": "نبذة عن العيادة وتاريخها",
+    "historyDesc": "هذا القسم مهيأ لإدراج القصة الرسمية وتاريخ التأسيس ومسيرة الفريق المؤسس لمركز Dentelia Dental Center فور اعتمادها.",
+    "missionTitle": "رسالتنا",
+    "missionDesc": "تقديم رعاية أسنان مخصصة وميسّرة ضمن أجواء هادئة مع شرح كل خطوة علاجية بشفافية.",
+    "valuesTitle": "قيمنا",
+    "values": [
+      { "title": "الإنصات والوضوح", "desc": "توضيح كل مرحلة قبل البدء بأي إجراء." },
+      { "title": "الصرامة السريرية", "desc": "الالتزام المستمر بمعايير النظافة والتنظيم." },
+      { "title": "راحة المريض", "desc": "مساحات هادئة وتجربة حجز سلسة." },
+      { "title": "الشفافية", "desc": "معلومات موثقة وتقليل البيانات الشخصية." }
+    ],
+    "facilitiesTitle": "المرافق والتجهيزات",
+    "facilitiesDesc": "صُممت مساحات الاستقبال والفحص لتجمع بين الهدوء والتقنية الحديثة. ستُضاف مواصفات الأجهزة المعتمدة بعد تأكيدها من العيادة."
+  },
+  "treatments": {
+    "eyebrow": "دليل العلاجات",
+    "title": "علاجات وتخصصات طب الأسنان",
+    "subtitle": "يمكن للإدارة تفعيل أو إخفاء كل علاج لضمان عرض الخدمات الفعلية فقط.",
+    "benefitsTitle": "أبرز المزايا",
+    "durationLabel": "المدة التقديرية",
+    "bookThis": "احجز هذا العلاج",
+    "scopeNote": "ملاحظة: هذه الفئات مقترحة بشكل مبدئي بانتظار التأكيد النهائي من العيادة.",
+    "categories": {
+      "all": "الكل",
+      "general": "عام",
+      "hygiene": "وقاية ونظافة",
+      "orthodontics": "تقويم",
+      "implants": "زراعة",
+      "cosmetic": "تجميل",
+      "surgery": "جراحة",
+      "pediatric": "أطفال",
+      "periodontics": "لثة"
+    }
+  },
+  "doctors": {
+    "eyebrow": "الفريق الطبي",
+    "title": "أطباؤنا",
+    "subtitle": "استعرض ملفات الأطباء المهيئين لحجز المواعيد عبر الإنترنت.",
+    "bookWith": "احجز مع هذا الطبيب",
+    "placeholderBadge": "ملف نموذجي قيد التأكيد",
+    "noPhotoLabel": "الصورة الرسمية قيد الإضافة",
+    "availabilityNote": "تتبع المواعيد المتاحة أثناء الحجز جدول العمل المحدد في لوحة الإدارة."
+  },
+  "gallery": {
+    "eyebrow": "معرض الصور",
+    "title": "استكشف مساحاتنا",
+    "subtitle": "نظرة على الطابع المعماري والهادئ. يمكنك استبدال هذه الصور باللقطات الرسمية داخل المجلد public/images/.",
+    "categories": {
+      "all": "الكل",
+      "reception": "الاستقبال",
+      "rooms": "غرف الفحص",
+      "equipment": "التجهيزات",
+      "care": "النظافة والرعاية"
+    },
+    "items": [
+      { "id": "g1", "src": "/images/hero-clinic.jpg", "category": "reception", "title": "قاعة الاستقبال", "caption": "استقبال مشرق مصمم لترحيب هادئ." },
+      { "id": "g2", "src": "/images/reception-lounge.jpg", "category": "reception", "title": "صالة الانتظار", "caption": "خامات دافئة وأجواء مريحة قبل الموعد." },
+      { "id": "g3", "src": "/images/consultation-room.jpg", "category": "rooms", "title": "غرفة الفحص", "caption": "مساحة علاجية مريحة تحترم الخصوصية." },
+      { "id": "g4", "src": "/images/dental-equipment.jpg", "category": "equipment", "title": "ركن التشخيص", "caption": "بيئة مهيأة للتجهيزات الرقمية الحديثة." },
+      { "id": "g5", "src": "/images/dental-hygiene-care.jpg", "category": "care", "title": "التعقيم والتحضير", "caption": "عناية دقيقة بالتفاصيل وتحضير سريري منظّم." }
+    ]
+  },
+  "contact": {
+    "eyebrow": "تواصل معنا",
+    "title": "نحن هنا لمساعدتك",
+    "subtitle": "اطلع على بيانات المركز أو أرسل رسالة مباشرة إلى الاستقبال.",
+    "infoTitle": "بيانات التواصل",
+    "address": "العنوان",
+    "phone": "الهاتف",
+    "whatsapp": "واتساب",
+    "email": "البريد الإلكتروني",
+    "hours": "أوقات العمل",
+    "social": "التواصل الاجتماعي",
+    "mapsTitle": "الموقع على الخريطة",
+    "mapsPending": "ستظهر خريطة Google Maps فور تأكيد العنوان الرسمي للعيادة.",
+    "whatsappCta": "تواصل عبر واتساب",
+    "whatsappMessage": "مرحباً Dentelia Dental Center، لدي استفسار بخصوص موعد.",
+    "formTitle": "أرسل رسالة",
+    "fields": {
+      "fullName": "الاسم الكامل",
+      "phone": "رقم الهاتف",
+      "email": "البريد الإلكتروني (اختياري)",
+      "subject": "الموضوع (اختياري)",
+      "message": "الرسالة"
+    },
+    "validation": {
+      "fullNameRequired": "يرجى إدخال الاسم الكامل.",
+      "phoneOrEmailRequired": "يرجى إدخال رقم هاتف أو بريد إلكتروني.",
+      "emailInvalid": "البريد الإلكتروني غير صحيح.",
+      "messageMin": "يجب أن تحتوي الرسالة على 10 أحرف على الأقل.",
+      "messageMax": "الحد الأقصى 2000 حرف."
+    },
+    "submit": "إرسال الرسالة",
+    "submitting": "جارٍ الإرسال...",
+    "successTitle": "تم تسجيل رسالتك",
+    "successSupabase": "شكراً لك! تم إرسال رسالتك إلى استقبال العيادة.",
+    "successPreview": "وضع المعاينة المحلية: تم حفظ الرسالة محلياً داخل المتصفح (اربط Supabase للاستقبال الفعلي).",
+    "spamError": "تم حجب الإرسال بواسطة الحماية من الرسائل المزعجة.",
+    "genericError": "تعذر إرسال الرسالة حالياً."
+  },
+  "booking": {
+    "eyebrow": "الحجز عبر الإنترنت",
+    "title": "احجز استشارتك",
+    "subtitle": "اختر العلاج والطبيب والوقت المتاح مباشرة.",
+    "steps": [
+      "العلاج",
+      "الطبيب",
+      "التاريخ",
+      "الوقت",
+      "البيانات",
+      "التأكيد"
+    ],
+    "step1Title": "1. اختر العلاج المطلوب",
+    "step2Title": "2. اختر الطبيب",
+    "step2Empty": "لا يوجد أطباء نشطون مرتبطون بهذا العلاج حالياً.",
+    "step3Title": "3. اختر التاريخ",
+    "step3Closed": "مغلق / غير متاح",
+    "step4Title": "4. اختر الوقت المناسب",
+    "step4Empty": "لا توجد أوقات متاحة في هذا اليوم. يرجى اختيار تاريخ آخر.",
+    "step4Loading": "جارٍ فحص التوافر...",
+    "step5Title": "5. بيانات التواصل الأساسية",
+    "step5Privacy": "نجمع فقط البيانات الضرورية لحجز الموعد (دون أي سجلات أو تشخيصات طبية).",
+    "fields": {
+      "firstName": "الاسم الأول",
+      "lastName": "اللقب",
+      "phone": "رقم الهاتف",
+      "email": "البريد الإلكتروني (اختياري)",
+      "note": "ملاحظة إضافية (اختياري)",
+      "notePlaceholder": "ملاحظات تنظيمية فقط دون تفاصيل طبية حساسة."
+    },
+    "validation": {
+      "firstNameRequired": "يرجى إدخال الاسم الأول.",
+      "lastNameRequired": "يرجى إدخال اللقب.",
+      "phoneInvalid": "يرجى إدخال رقم هاتف صحيح.",
+      "emailInvalid": "البريد الإلكتروني غير صحيح.",
+      "noteTooLong": "الحد الأقصى 600 حرف."
+    },
+    "confirmBooking": "تأكيد طلب الحجز",
+    "submitting": "جارٍ التأكيد...",
+    "slotTakenError": "هذا الوقت لم يعد متاحاً. يرجى اختيار موعد آخر.",
+    "spamError": "تم حجب الإرسال بواسطة الحماية من السبام.",
+    "summaryTitle": "ملخص الحجز",
+    "summaryService": "العلاج",
+    "summaryDoctor": "الطبيب",
+    "summaryDate": "التاريخ",
+    "summaryTime": "الوقت",
+    "summaryDuration": "المدة",
+    "summaryTimezone": "المنطقة الزمنية",
+    "confirmationTitle": "تم تسجيل طلب الموعد بنجاح",
+    "confirmationSubtitle": "احتفظ بالمرجع الخاص بك. سيتواصل معك الاستقبال لتأكيد الموعد.",
+    "referenceLabel": "مرجع الحجز",
+    "statusLabel": "الحالة",
+    "notifWarning": "ملاحظة: لا يوجد مزود بريد/واتساب/رسائل مفعّل حالياً؛ لم يتم إرسال أي إشعار تلقائي.",
+    "bookAnother": "حجز موعد آخر",
+    "backHome": "العودة للرئيسية",
+    "policyNote": "الإلغاء أو التأجيل: يرجى إبلاغ العيادة قبل 24 ساعة على الأقل."
+  },
+  "status": {
+    "pending": "قيد الانتظار",
+    "confirmed": "مؤكد",
+    "cancelled": "ملغى",
+    "completed": "مكتمل",
+    "no_show": "لم يحضر"
+  },
+  "admin": {
+    "brandSubtitle": "الإدارة",
+    "nav": {
+      "dashboard": "نظرة عامة",
+      "appointments": "المواعيد",
+      "calendar": "التقويم",
+      "patients": "المرضى",
+      "doctors": "الأطباء",
+      "services": "الخدمات",
+      "settings": "الإعدادات",
+      "backToSite": "الموقع العام",
+      "logout": "تسجيل الخروج"
+    },
+    "login": {
+      "title": "دخول فريق Dentelia",
+      "subtitle": "سجّل الدخول لإدارة المواعيد والأطباء والأوقات المتاحة.",
+      "email": "البريد المهني",
+      "password": "كلمة المرور",
+      "signIn": "دخول",
+      "previewBtn": "الدخول بوضع المعاينة المحلية",
+      "previewNote": "لم يتم تفعيل Supabase Auth بعد. يتيح وضع المعاينة اختبار لوحة التحكم محلياً.",
+      "error": "بيانات الدخول غير صحيحة أو الحساب غير مخول."
+    },
+    "dashboard": {
+      "title": "لوحة التحكم",
+      "today": "مواعيد اليوم",
+      "pending": "قيد الانتظار",
+      "confirmed": "مؤكدة",
+      "cancelled": "ملغاة",
+      "upcoming": "الاستشارات القادمة",
+      "empty": "لا توجد مواعيد مسجلة حالياً.",
+      "syncCardTitle": "تكامل DentaFlow Desktop",
+      "syncAwaiting": "عقد API جاهز — بانتظار ربط مستودع DentaFlow الفعلي."
+    },
+    "appointments": {
+      "title": "إدارة المواعيد",
+      "filterDoctor": "جميع الأطباء",
+      "filterStatus": "جميع الحالات",
+      "confirm": "تأكيد",
+      "cancel": "إلغاء",
+      "complete": "إنهاء",
+      "noShow": "غياب",
+      "reschedule": "إعادة جدولة",
+      "rescheduleTitle": "إعادة جدولة الموعد",
+      "newDate": "تاريخ جديد",
+      "newSlot": "وقت جديد",
+      "empty": "لا توجد مواعيد مطابقة للبحث."
+    },
+    "calendar": {
+      "title": "التقويم والفترات المحجوبة",
+      "views": { "day": "يوم", "week": "أسبوع", "month": "شهر" },
+      "blockTitle": "حجب وقت / عطلة",
+      "blockScopeClinic": "العيادة بالكامل",
+      "blockStart": "البداية",
+      "blockEnd": "النهاية",
+      "blockReason": "السبب (عطلة، استراحة...)",
+      "addBlock": "حجب الفترة",
+      "blockedList": "الفترات المحجوبة",
+      "noBlocks": "لا توجد فترات محجوبة."
+    },
+    "patients": {
+      "title": "دليل المرضى",
+      "privacyNotice": "بيانات تواصل أساسية فقط: لا تُخزن هنا تشخيصات أو وصفات أو صور أشعة.",
+      "editTitle": "تعديل بيانات التواصل",
+      "appointmentsCount": "مواعيد",
+      "empty": "لا يوجد مرضى مسجلون حالياً."
+    },
+    "doctors": {
+      "title": "إدارة الأطباء",
+      "addDoctor": "إضافة طبيب",
+      "editDoctor": "تعديل",
+      "fullName": "الاسم الكامل",
+      "specialtyFr": "التخصص (FR)",
+      "servicesAssigned": "الخدمات المسندة",
+      "weeklyHours": "ساعات العمل الأسبوعية",
+      "working": "يعمل",
+      "activeToggle": "ظاهر بالموقع"
+    },
+    "services": {
+      "title": "إدارة الخدمات",
+      "addService": "إضافة خدمة",
+      "duration": "المدة (دقيقة)",
+      "active": "مفعّل",
+      "inactive": "مخفي",
+      "toggle": "تفعيل / إخفاء"
+    },
+    "settings": {
+      "title": "الإعدادات والتكاملات",
+      "clinicInfoTitle": "بيانات العيادة المطلوب تأكيدها",
+      "confirmed": "مهيّأ",
+      "missing": "بانتظار التأكيد",
+      "notificationsTitle": "مزودو الإشعارات",
+      "notConfigured": "غير مفعّل (لا يتم المحاكاة)",
+      "configured": "مهيّأ على الخادم",
+      "dentaflowTitle": "بنية مزامنة DentaFlow",
+      "dentaflowDesc": "لا يتصل الموقع مباشرة بقاعدة SQLite. يتم الربط عبر واجهة سحابية آمنة ومفاتيح منع التكرار."
+    }
+  },
+  "footer": {
+    "description": "رعاية أسنان مخصصة وحجز مواعيد سلس عبر الإنترنت.",
+    "quickLinks": "التنقل",
+    "contactTitle": "التواصل",
+    "ecosystemNote": "مهيّأ للتكامل مع منظومة DentaFlow",
+    "rights": "جميع الحقوق محفوظة."
+  }
+}
+

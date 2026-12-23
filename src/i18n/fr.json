@@ -1,0 +1,388 @@
+{
+  "meta": {
+    "home": {
+      "title": "Dentelia Dental Center – Soins dentaires & rendez-vous en ligne",
+      "description": "Dentelia Dental Center : soins dentaires personnalisés alliant technologie moderne, expertise professionnelle et prise de rendez-vous en ligne."
+    },
+    "about": {
+      "title": "À propos – Dentelia Dental Center",
+      "description": "Découvrez la mission, les valeurs, l'approche médicale et les installations de Dentelia Dental Center."
+    },
+    "treatments": {
+      "title": "Soins & Traitements – Dentelia Dental Center",
+      "description": "Parcourez le catalogue de soins dentaires de Dentelia Dental Center et réservez votre consultation en ligne."
+    },
+    "doctors": {
+      "title": "Nos Dentistes – Dentelia Dental Center",
+      "description": "Rencontrez l'équipe médicale de Dentelia Dental Center et choisissez votre praticien lors de la réservation."
+    },
+    "gallery": {
+      "title": "Galerie – Dentelia Dental Center",
+      "description": "Découvrez l'accueil, les salles de consultation et l'environnement serein de Dentelia Dental Center."
+    },
+    "contact": {
+      "title": "Contact – Dentelia Dental Center",
+      "description": "Coordonnées, horaires, localisation et formulaire de contact de Dentelia Dental Center."
+    },
+    "booking": {
+      "title": "Prendre rendez-vous – Dentelia Dental Center",
+      "description": "Réservez votre consultation en ligne en quelques étapes selon le traitement, le praticien et les créneaux disponibles."
+    },
+    "admin": {
+      "title": "Administration – Dentelia Dental Center",
+      "description": "Tableau de bord sécurisé réservé à l'équipe de Dentelia Dental Center."
+    }
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "treatments": "Traitements",
+    "doctors": "Nos dentistes",
+    "gallery": "Galerie",
+    "contact": "Contact",
+    "book": "Prendre rendez-vous",
+    "admin": "Espace équipe",
+    "selectLanguage": "Choisir la langue",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "skipToContent": "Aller au contenu principal"
+  },
+  "common": {
+    "bookAppointment": "Prendre rendez-vous",
+    "discoverClinic": "Découvrir la clinique",
+    "viewAllTreatments": "Voir tous les traitements",
+    "viewTeam": "Découvrir l'équipe",
+    "learnMore": "En savoir plus",
+    "back": "Retour",
+    "next": "Continuer",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "close": "Fermer",
+    "minutes": "min",
+    "toConfirm": "À confirmer par la clinique",
+    "illustrativeImageNote": "Visuel architectural illustratif — remplaçable par les photographies officielles de la clinique.",
+    "previewBanner": "Mode aperçu local : Supabase n'est pas encore configuré. Les réservations et modifications admin sont enregistrées localement dans votre navigateur.",
+    "loading": "Chargement...",
+    "all": "Tous",
+    "search": "Rechercher..."
+  },
+  "home": {
+    "heroEyebrow": "Dentelia Dental Center · Soins personnalisés",
+    "heroTitle": "Votre sourire mérite des soins d’exception.",
+    "heroSubtitle": "Découvrez des soins dentaires personnalisés alliant technologie moderne, expertise professionnelle et expérience patient sereine.",
+    "primaryCta": "Prendre rendez-vous",
+    "secondaryCta": "Découvrir la clinique",
+    "trustEyebrow": "Nos engagements vérifiables",
+    "trustItems": [
+      {
+        "title": "Spécialités structurées",
+        "description": "Un catalogue clair couvrant la prévention, les soins généraux et spécialisés."
+      },
+      {
+        "title": "Équipe dédiée",
+        "description": "Des praticiens identifiés avec prise de rendez-vous adaptée à leurs horaires."
+      },
+      {
+        "title": "Équipement moderne",
+        "description": "Des salles de consultation conçues pour le confort, l’hygiène et la précision."
+      },
+      {
+        "title": "Approche centrée patient",
+        "description": "Écoute attentive, pédagogie claire et parcours de réservation simplifié."
+      }
+    ],
+    "servicesEyebrow": "Nos traitements",
+    "servicesTitle": "Des soins adaptés à chaque étape de votre sourire",
+    "servicesSubtitle": "Catalogue configurable selon les spécialités confirmées par Dentelia Dental Center.",
+    "aboutEyebrow": "Notre clinique",
+    "aboutTitle": "Une atmosphère apaisante pensée autour du patient",
+    "aboutDesc": "Dentelia Dental Center associe une organisation rigoureuse, un accueil chaleureux et une prise de rendez-vous en ligne fluide pour simplifier votre parcours de soins.",
+    "aboutBullets": [
+      "Prise de rendez-vous en ligne selon les disponibilités réelles",
+      "Règles strictes d'hygiène et d'environnement clinique",
+      "Suivi administratif clair sans surcharge inutile"
+    ],
+    "teamEyebrow": "Équipe médicale",
+    "teamTitle": "Des praticiens à votre écoute",
+    "teamSubtitle": "Les noms, qualifications et portraits officiels sont administrés directement depuis l'espace équipe.",
+    "testimonialsTitle": "Avis patients",
+    "testimonialsPending": "Les témoignages patients seront publiés uniquement après accord écrit de chaque patient concerné.",
+    "ctaTitle": "Prêt à prendre soin de votre sourire ?",
+    "ctaSubtitle": "Choisissez votre soin, votre praticien et un créneau disponible en quelques instants.",
+    "ctaButton": "Réserver votre rendez-vous"
+  },
+  "about": {
+    "eyebrow": "À propos",
+    "title": "Dentelia Dental Center : exigence médicale et sérénité",
+    "subtitle": "Un environnement moderne pensé pour offrir une prise en charge claire, confortable et respectueuse de chaque patient.",
+    "historyTitle": "Présentation & histoire",
+    "historyDesc": "Cette section est prête à accueillir l'histoire officielle, la date d'ouverture et le parcours des fondateurs de Dentelia Dental Center dès validation par la clinique.",
+    "missionTitle": "Notre mission",
+    "missionDesc": "Proposer des soins dentaires accessibles et personnalisés, dans un cadre apaisant où chaque décision de traitement est expliquée avec transparence.",
+    "valuesTitle": "Nos valeurs",
+    "values": [
+      { "title": "Écoute & pédagogie", "desc": "Prendre le temps d'expliquer chaque étape avant toute intervention." },
+      { "title": "Rigueur clinique", "desc": "Protocoles d'hygiène et d'organisation suivis avec constance." },
+      { "title": "Confort patient", "desc": "Espaces calmes et parcours de rendez-vous sans friction." },
+      { "title": "Transparence", "desc": "Informations vérifiées, données minimisées et respect de la confidentialité." }
+    ],
+    "facilitiesTitle": "Installations & équipements",
+    "facilitiesDesc": "Nos espaces d'accueil et de consultation sont conçus pour allier clarté, hygiène et technologie moderne. Les fiches d'équipements spécifiques seront complétées avec l'inventaire validé par la clinique."
+  },
+  "treatments": {
+    "eyebrow": "Catalogue des soins",
+    "title": "Traitements & spécialités dentaires",
+    "subtitle": "Chaque traitement affiché peut être activé ou désactivé par l'administration afin de refléter uniquement les actes effectivement proposés par la clinique.",
+    "benefitsTitle": "Points clés",
+    "durationLabel": "Durée indicative",
+    "bookThis": "Réserver ce soin",
+    "scopeNote": "Note : cette liste initiale rassemble les catégories proposées ; seule la clinique valide les spécialités publiées en production.",
+    "categories": {
+      "all": "Toutes",
+      "general": "Générale",
+      "hygiene": "Hygiène",
+      "orthodontics": "Orthodontie",
+      "implants": "Implantologie",
+      "cosmetic": "Esthétique",
+      "surgery": "Chirurgie",
+      "pediatric": "Pédodontie",
+      "periodontics": "Parodontologie"
+    }
+  },
+  "doctors": {
+    "eyebrow": "Équipe médicale",
+    "title": "Nos dentistes",
+    "subtitle": "Découvrez les profils praticiens configurés pour la prise de rendez-vous en ligne.",
+    "bookWith": "Réserver avec ce praticien",
+    "placeholderBadge": "Profil modèle à confirmer",
+    "noPhotoLabel": "Portrait officiel à ajouter",
+    "availabilityNote": "Les horaires affichés lors de la réservation dépendent du planning configuré par l'administration."
+  },
+  "gallery": {
+    "eyebrow": "Galerie",
+    "title": "Découvrez nos espaces",
+    "subtitle": "Un aperçu de l'ambiance architecturale et clinique. Remplacez ces visuels par vos photographies officielles dans public/images/.",
+    "categories": {
+      "all": "Tout",
+      "reception": "Accueil",
+      "rooms": "Consultations",
+      "equipment": "Équipements",
+      "care": "Soins & Hygiène"
+    },
+    "items": [
+      { "id": "g1", "src": "/images/hero-clinic.jpg", "category": "reception", "title": "Espace d'accueil", "caption": "Réception lumineuse pensée pour une arrivée sereine." },
+      { "id": "g2", "src": "/images/reception-lounge.jpg", "category": "reception", "title": "Salon d'attente", "caption": "Ambiance apaisante et matériaux naturels." },
+      { "id": "g3", "src": "/images/consultation-room.jpg", "category": "rooms", "title": "Salle de consultation", "caption": "Cabinet ergonomique conçu pour le confort et la confidentialité." },
+      { "id": "g4", "src": "/images/dental-equipment.jpg", "category": "equipment", "title": "Espace diagnostic", "caption": "Environnement préparé pour l'équipement numérique moderne." },
+      { "id": "g5", "src": "/images/dental-hygiene-care.jpg", "category": "care", "title": "Hygiène & préparation", "caption": "Soin des détails et rigueur dans la préparation des instruments." }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Nous contacter",
+    "subtitle": "Retrouvez les informations pratiques de Dentelia Dental Center ou envoyez-nous un message.",
+    "infoTitle": "Informations pratiques",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "whatsapp": "WhatsApp",
+    "email": "E-mail",
+    "hours": "Horaires d'ouverture",
+    "social": "Réseaux sociaux",
+    "mapsTitle": "Localisation",
+    "mapsPending": "La carte Google Maps sera intégrée dès confirmation de l'adresse officielle de la clinique.",
+    "whatsappCta": "Écrire sur WhatsApp",
+    "whatsappMessage": "Bonjour Dentelia Dental Center, je souhaite obtenir un renseignement.",
+    "formTitle": "Envoyer un message",
+    "fields": {
+      "fullName": "Nom complet",
+      "phone": "Téléphone",
+      "email": "E-mail (optionnel)",
+      "subject": "Objet (optionnel)",
+      "message": "Message"
+    },
+    "validation": {
+      "fullNameRequired": "Veuillez saisir votre nom complet.",
+      "phoneOrEmailRequired": "Veuillez renseigner un téléphone ou un e-mail.",
+      "emailInvalid": "Adresse e-mail invalide.",
+      "messageMin": "Votre message doit contenir au moins 10 caractères.",
+      "messageMax": "Maximum 2000 caractères."
+    },
+    "submit": "Envoyer le message",
+    "submitting": "Envoi...",
+    "successTitle": "Message enregistré",
+    "successSupabase": "Merci ! Votre message a bien été transmis à l'accueil de la clinique.",
+    "successPreview": "Mode aperçu local : votre message a été sauvegardé localement dans votre navigateur (configurez Supabase pour une réception réelle).",
+    "spamError": "Envoi bloqué par la protection anti-spam. Patientez quelques instants.",
+    "genericError": "Impossible d'envoyer votre message pour le moment."
+  },
+  "booking": {
+    "eyebrow": "Rendez-vous en ligne",
+    "title": "Réservez votre consultation",
+    "subtitle": "Sélectionnez votre traitement, votre praticien et un créneau disponible en temps réel.",
+    "steps": [
+      "Traitement",
+      "Dentiste",
+      "Date",
+      "Horaire",
+      "Informations",
+      "Confirmation"
+    ],
+    "step1Title": "1. Choisissez votre traitement",
+    "step2Title": "2. Choisissez votre praticien",
+    "step2Empty": "Aucun praticien actif n'est associé à ce traitement pour le moment.",
+    "step3Title": "3. Choisissez une date",
+    "step3Closed": "Fermé / indisponible",
+    "step4Title": "4. Choisissez un créneau horaire",
+    "step4Empty": "Aucun créneau disponible à cette date. Veuillez choisir un autre jour.",
+    "step4Loading": "Calcul des disponibilités...",
+    "step5Title": "5. Vos coordonnées",
+    "step5Privacy": "Nous collectons uniquement les informations nécessaires à la prise de rendez-vous (aucun dossier médical ni diagnostic en ligne).",
+    "fields": {
+      "firstName": "Prénom",
+      "lastName": "Nom",
+      "phone": "Téléphone",
+      "email": "E-mail (optionnel)",
+      "note": "Message complémentaire (optionnel)",
+      "notePlaceholder": "Précisez vos disponibilités ou une demande particulière (sans informations médicales sensibles)."
+    },
+    "validation": {
+      "firstNameRequired": "Veuillez renseigner votre prénom.",
+      "lastNameRequired": "Veuillez renseigner votre nom.",
+      "phoneInvalid": "Veuillez saisir un numéro de téléphone valide.",
+      "emailInvalid": "Adresse e-mail invalide.",
+      "noteTooLong": "Maximum 600 caractères."
+    },
+    "confirmBooking": "Confirmer la demande",
+    "submitting": "Validation...",
+    "slotTakenError": "Ce créneau vient d'être réservé ou n'est plus disponible. Veuillez choisir un autre horaire.",
+    "spamError": "Requête bloquée par la protection anti-spam. Patientez quelques secondes.",
+    "summaryTitle": "Récapitulatif",
+    "summaryService": "Soin",
+    "summaryDoctor": "Praticien",
+    "summaryDate": "Date",
+    "summaryTime": "Horaire",
+    "summaryDuration": "Durée",
+    "summaryTimezone": "Fuseau horaire",
+    "confirmationTitle": "Demande de rendez-vous enregistrée",
+    "confirmationSubtitle": "Conservez votre référence unique. L'accueil de la clinique confirmera votre créneau.",
+    "referenceLabel": "Référence de réservation",
+    "statusLabel": "Statut",
+    "notifWarning": "Note : aucun fournisseur e-mail/WhatsApp/SMS n'est configuré sur cet environnement ; aucune notification automatique n'a été envoyée.",
+    "bookAnother": "Réserver un autre rendez-vous",
+    "backHome": "Retour à l'accueil",
+    "policyNote": "Annulation ou report : merci de prévenir la clinique au moins 24 h à l'avance."
+  },
+  "status": {
+    "pending": "En attente",
+    "confirmed": "Confirmé",
+    "cancelled": "Annulé",
+    "completed": "Terminé",
+    "no_show": "Absent"
+  },
+  "admin": {
+    "brandSubtitle": "Administration",
+    "nav": {
+      "dashboard": "Vue d'ensemble",
+      "appointments": "Rendez-vous",
+      "calendar": "Calendrier",
+      "patients": "Patients",
+      "doctors": "Dentistes",
+      "services": "Services",
+      "settings": "Paramètres",
+      "backToSite": "Voir le site",
+      "logout": "Déconnexion"
+    },
+    "login": {
+      "title": "Accès équipe Dentelia",
+      "subtitle": "Connectez-vous pour gérer les rendez-vous, praticiens et horaires.",
+      "email": "E-mail professionnel",
+      "password": "Mot de passe",
+      "signIn": "Se connecter",
+      "previewBtn": "Entrer en mode aperçu local",
+      "previewNote": "Supabase Auth n'est pas encore configuré. Le mode aperçu permet de tester le tableau de bord localement.",
+      "error": "Identifiants invalides ou accès non autorisé."
+    },
+    "dashboard": {
+      "title": "Tableau de bord",
+      "today": "Aujourd'hui",
+      "pending": "En attente",
+      "confirmed": "Confirmés",
+      "cancelled": "Annulés",
+      "upcoming": "Prochaines consultations",
+      "empty": "Aucun rendez-vous enregistré pour le moment.",
+      "syncCardTitle": "Intégration DentaFlow Desktop",
+      "syncAwaiting": "Contrat API prêt — en attente de connexion au dépôt DentaFlow."
+    },
+    "appointments": {
+      "title": "Gestion des rendez-vous",
+      "filterDoctor": "Tous les praticiens",
+      "filterStatus": "Tous les statuts",
+      "confirm": "Confirmer",
+      "cancel": "Annuler",
+      "complete": "Terminer",
+      "noShow": "Absent",
+      "reschedule": "Replanifier",
+      "rescheduleTitle": "Replanifier le rendez-vous",
+      "newDate": "Nouvelle date",
+      "newSlot": "Nouvel horaire",
+      "empty": "Aucun rendez-vous ne correspond à vos filtres."
+    },
+    "calendar": {
+      "title": "Calendrier & indisponibilités",
+      "views": { "day": "Jour", "week": "Semaine", "month": "Mois" },
+      "blockTitle": "Bloquer un créneau / congé",
+      "blockScopeClinic": "Toute la clinique",
+      "blockStart": "Début",
+      "blockEnd": "Fin",
+      "blockReason": "Motif (ex. jour férié, pause)",
+      "addBlock": "Bloquer",
+      "blockedList": "Périodes bloquées",
+      "noBlocks": "Aucune période bloquée."
+    },
+    "patients": {
+      "title": "Annuaire patients",
+      "privacyNotice": "Données minimisées uniquement : aucun diagnostic, ordonnance ni radiographie n'est stocké ici.",
+      "editTitle": "Modifier les coordonnées",
+      "appointmentsCount": "RDV",
+      "empty": "Aucun patient enregistré."
+    },
+    "doctors": {
+      "title": "Gestion des praticiens",
+      "addDoctor": "Ajouter un praticien",
+      "editDoctor": "Modifier",
+      "fullName": "Nom complet",
+      "specialtyFr": "Spécialité (FR)",
+      "servicesAssigned": "Soins associés",
+      "weeklyHours": "Horaires hebdomadaires",
+      "working": "Actif",
+      "activeToggle": "Visible sur le site"
+    },
+    "services": {
+      "title": "Gestion des services",
+      "addService": "Ajouter un service",
+      "duration": "Durée (min)",
+      "active": "Actif",
+      "inactive": "Masqué",
+      "toggle": "Activer / Désactiver"
+    },
+    "settings": {
+      "title": "Paramètres & intégrations",
+      "clinicInfoTitle": "Informations cliniques à confirmer",
+      "confirmed": "Configuré",
+      "missing": "À fournir",
+      "notificationsTitle": "Fournisseurs de notifications",
+      "notConfigured": "Non configuré (aucun envoi simulé)",
+      "configured": "Configuré côté serveur",
+      "dentaflowTitle": "Architecture de synchronisation DentaFlow",
+      "dentaflowDesc": "Le site ne se connecte jamais directement à SQLite. Il s'interface via une API Cloud sécurisée avec clés d'idempotence et file hors ligne."
+    }
+  },
+  "footer": {
+    "description": "Soins dentaires personnalisés et prise de rendez-vous en ligne fluide.",
+    "quickLinks": "Navigation",
+    "contactTitle": "Contact",
+    "ecosystemNote": "Plateforme compatible avec l'écosystème DentaFlow",
+    "rights": "Tous droits réservés."
+  }
+}
+
